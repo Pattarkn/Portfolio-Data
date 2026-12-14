@@ -803,7 +803,8 @@ trCorner.insertBefore(langControl.getContainer(), trCorner.firstChild);
 // ---------- Water wells ----------
 // =====================================================================
 // Field names (must match the column names in the GeoJSON exactly)
-const WELL_FILE           = 'TH_underground_water_well.geojson';
+const WELL_FILE           = 'wells_compact.json';                  // small file made by shrink_wells.py
+const WELL_FILE_FULL      = 'TH_underground_water_well.geojson';   // used only if the small one is missing
 const WELL_LABEL_FIELD    = 'หมายเลขบ่อ';   // label on the map
 const WELL_TYPE_FIELD     = 'ประเภทบ่อ';    // marker colour + type filter
 const WELL_PROV_FIELD     = 'จังหวัด';      // province filter
@@ -890,8 +891,26 @@ function wellPopupHTML(p) {
 }
 
 // ---------- Load wells ----------
+// wells_compact.json = one table (column names once, repeated words as numbers) → back to GeoJSON points
+function compactToGeoJSON(c) {
+    return {
+        type: 'FeatureCollection',
+        features: c.rows.map(row => {
+            const props = {};
+            c.fields.forEach((k, i) => {
+                let v = row[i + 2];
+                if (v === undefined || v === null) return;
+                if (c.lookup[k]) v = c.lookup[k][v];
+                props[k] = v;
+            });
+            return { type: 'Feature', properties: props, geometry: { type: 'Point', coordinates: [row[0], row[1]] } };
+        })
+    };
+}
+
 fetch(WELL_FILE)
-    .then(r => r.json())
+    .then(r => r.ok ? r.json() : fetch(WELL_FILE_FULL).then(r2 => r2.json()))
+    .then(d => d.format === 'wells-compact-1' ? compactToGeoJSON(d) : d)
     .then(data => {
 
         // Colour for every type found in the file
