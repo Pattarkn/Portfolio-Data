@@ -4,7 +4,7 @@
 
 // ---------- 1. Your GeoJSON files (folder: ASEAN_Geojson) ----------
 // "page" (optional): popup in that country shows a link to this page.
-const DATA_FOLDER = 'ASEAN_Geojson/';
+const DATA_FOLDER = '';
 const ASEAN_FILES = [
     { file: 'th.json', nameTH: 'ไทย',          nameEN: 'Thailand',    page: 'thailand.html' },
     { file: 'mm.json', nameTH: 'เมียนมา',       nameEN: 'Myanmar' },
