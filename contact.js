@@ -9,7 +9,7 @@ const MY_EMAIL = 'pattarakan.prapan@gmail.com';
 
 // 2. Formspree form ID (free at https://formspree.io → New form → copy the ID,
 //    e.g. the "xyzabcd" part of https://formspree.io/f/xyzabcd). Leave '' to use email app.
-const FORMSPREE_ID = '';
+const FORMSPREE_ID = 'mbgyygbq';
 
 // ---------- Elements ----------
 const form     = document.getElementById('contactForm');
