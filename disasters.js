@@ -43,7 +43,26 @@ const COL_EN = {
     'ถนน (สาย)': 'Roads damaged', 'บ่อปลา/กุ้ง (บ่อ)': 'Fish/shrimp ponds',
     'รถบรรทุกน้ำ (คัน)': 'Water trucks sent', 'เครื่องสูบน้ำ (เครื่อง)': 'Water pumps sent',
     'แจกจ่ายน้ำอุปโภคบริโภค (ลิตร)': 'Water distributed (litres)',
-    'รวมเครื่องกันหนาว (ชิ้น)': 'Winter items distributed', 'ผ้านวม (ผืน)': 'Blankets', 'เสื้อกันหนาว (ตัว)': 'Coats'
+    'รวมเครื่องกันหนาว (ชิ้น)': 'Winter items distributed', 'ผ้านวม (ผืน)': 'Blankets', 'เสื้อกันหนาว (ตัว)': 'Coats',
+    // more columns (fires, storms, floods, cold)
+    'จำนวน (ครั้ง)': 'Number of events',
+    'อาคาร/พาณิชย์ (แห่ง)': 'Commercial buildings (sites)', 'อาคารพาณิชย์ (หลัง)': 'Commercial buildings',
+    'อาคารพาณิชย์(หลัง)': 'Commercial buildings',
+    'โรงแรม (แห่ง)': 'Hotels (sites)', 'โรงแรม/อพาร์ทเมนท์ (แห่ง)': 'Hotels / apartments (sites)',
+    'โรงงาน/โรงสี (แห่ง)': 'Factories / mills (sites)',
+    'วัด/โรงเรียน/สถานราชการ (แห่ง)': 'Temples / schools / government buildings',
+    'วัด/โรงเรียน/สถานที่ราชการ (แห่ง)': 'Temples / schools / government buildings',
+    'วัด/มัสยิด/โรงเรียน/สถานที่ราชการ (แห่ง)': 'Temples / mosques / schools / government buildings',
+    'ห้างสรรพสินค้า/อาคารสูง (แห่ง)': 'Shopping malls / high-rise buildings',
+    'ยุ้งข้าว/โรงเรือน (หลัง)': 'Rice barns / sheds', 'คอกสัตว์ (แห่ง)': 'Animal pens',
+    'รถยนต์/รถอื่น ๆ (คัน)': 'Cars / other vehicles', 'เรือประมง/เรืออื่นๆ (ลำ)': 'Fishing / other boats',
+    'สะพาน/คอฯ  (แห่ง)': 'Bridges / culverts', 'ท่อระบายน้ำ (แห่ง)': 'Drains',
+    'ทำนบ/ฝาย/เหมือง (แห่ง)': 'Dykes / weirs / irrigation channels',
+    'เสาไฟฟ้า': 'Power poles', 'พืชผลทางเกษตร (ต้น)': 'Crop plants damaged',
+    'มุลค่าความเสียหาย (บาท)': 'Damage value (THB)',
+    'เงินทดลองราชการ (บาท)': 'Government advance funds (THB)',
+    'ใช้จ่ายเงินทดรองราชการ (บาท)': 'Government advance funds spent (THB)',
+    'ไหมพรหม (ผืน)': 'Woollen blankets', 'อื่นๆ (ชิ้น)': 'Other items'
 };
 
 let pageLang = 'EN';     // TH / EN switch on this page
