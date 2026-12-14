@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DA Project | สถิติภัยพิบัติของประเทศไทย</title>
+    <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="page-plain">
+    <!-- Top menu: built by nav.js (edit the menu there) -->
+    <nav class="top-nav" id="topNav"></nav>
+    <script src="nav.js"></script>
+
+    <main class="da-wrap">
+        <section class="contact-card da-head">
+            <div>
+                <p class="da-kicker">DA Project · Data Analysis</p>
+                <h1 id="daTitle">สถิติภัยพิบัติของประเทศไทย</h1>
+                <p class="th-sub" id="daSub"></p>
+            </div>
+            <div class="lang-switch">
+                <button class="lang-btn" data-lang="TH">TH</button>
+                <button class="lang-btn active" data-lang="EN">EN</button>
+            </div>
+        </section>
+
+        <!-- Dashboard (same look as the map pop-up, but on the page) -->
+        <section class="dash-box da-dash">
+            <div class="dash-tabs" id="dashTabs"></div>
+            <div class="dash-body" id="dashBody"><p class="dash-loading">กำลังโหลด… · Loading…</p></div>
+            <div class="dash-foot" id="dashFoot"></div>
+        </section>
+    </main>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+    <script src="disasters.js"></script>
+</body>
+</html>

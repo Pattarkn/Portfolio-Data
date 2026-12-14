@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pattarakan · Geospatial Data Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<!-- Start page: the first thing people see.
+     Each text has an English version (class="en") and a Thai version (class="th");
+     the EN | TH buttons show one and hide the other. -->
+<body class="page-landing show-en">
+
+    <div class="landing-lang lang-switch">
+        <button class="lang-btn active" data-lang="en">EN</button>
+        <button class="lang-btn" data-lang="th">TH</button>
+    </div>
+
+    <main class="landing">
+        <header class="landing-head">
+            <p class="da-kicker">Portfolio · 2027</p>
+            <!-- Thai name: replace the text in the "th" span with your name in Thai if you like -->
+            <h1>
+                <span class="en">Pattarakan Prapan</span>
+                <span class="th">Pattarakan Prapan</span>
+            </h1>
+            <p class="landing-sub">
+                <span class="en">Geospatial data · Marine Survey Data · Data Analysis</span>
+                <span class="th">ข้อมูลเชิงพื้นที่ · ข้อมูลสำรวจทางทะเล · วิเคราะห์ข้อมูล</span>
+            </p>
+        </header>
+
+        <!-- Recruiters / HR / visitors: the main card -->
+        <section class="landing-card landing-main">
+            <div class="landing-icon"></div>
+            <h2>
+                <span class="en">Recruiters &amp; visitors</span>
+                <span class="th">สำหรับ HR และผู้เยี่ยมชม</span>
+            </h2>
+            <p>
+                <span class="en">See my projects: interactive maps, data analysis and dashboards.</span>
+                <span class="th">ดูผลงานของฉัน: แผนที่แบบโต้ตอบ การวิเคราะห์ข้อมูล และแดชบอร์ด</span>
+            </p>
+            <a class="landing-btn" href="thailand.html">
+                <span class="en">View portfolio →</span><span class="th">ดูผลงาน →</span>
+            </a>
+            <div class="landing-quick">
+                <a href="thailand.html">🗺️ <span class="en">Thailand map</span><span class="th">แผนที่ประเทศไทย</span></a>
+                <a href="asean.html">🌏 <span class="en">ASEAN map</span><span class="th">แผนที่อาเซียน</span></a>
+                <a href="da.html">📊 DA Project</a>
+                <a href="contact.html">✉️ <span class="en">Contact me</span><span class="th">ติดต่อ</span></a>
+            </div>
+        </section>
+
+        <footer class="landing-foot">
+            <span class="en">© Pattarakan Prapan · Chiang Mai, Thailand</span>
+            <span class="th">© Pattarakan Prapan · เชียงใหม่</span>
+        </footer>
+    </main>
+
+    <script>
+        // EN | TH switch (remembered for the next visit)
+        function setLang(lang) {
+            document.body.classList.toggle('show-en', lang === 'en');
+            document.body.classList.toggle('show-th', lang === 'th');
+            document.documentElement.lang = lang;
+            document.querySelectorAll('.landing-lang .lang-btn').forEach(b =>
+                b.classList.toggle('active', b.dataset.lang === lang));
+            try { localStorage.setItem('landingLang', lang); } catch (e) {}
+        }
+        document.querySelectorAll('.landing-lang .lang-btn').forEach(b =>
+            b.addEventListener('click', () => setLang(b.dataset.lang)));
+        let saved = null;
+        try { saved = localStorage.getItem('landingLang'); } catch (e) {}
+        setLang(saved === 'th' ? 'th' : 'en');
+    </script>
+</body>
+</html>

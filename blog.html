@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="robots" content="noindex">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel blog · บันทึกการเดินทาง</title>
+    <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="page-plain">
+    <!-- Travel menu (separate from the portfolio): built by nav.js, see TRAVEL_NAV_ITEMS -->
+    <nav class="top-nav" id="topNav" data-site="travel"></nav>
+    <script src="nav.js"></script>
+
+    <main class="blog-wrap">
+        <section class="contact-card blog-head">
+            <div>
+                <p class="da-kicker">Travel</p>
+                <h1 id="blogTitle"></h1>
+                <p class="th-sub" id="blogSub"></p>
+            </div>
+            <div class="lang-switch">
+                <button class="lang-btn" data-lang="TH">TH</button>
+                <button class="lang-btn" data-lang="EN">EN</button>
+            </div>
+        </section>
+
+        <!-- list of posts, or one post (filled by blog.js) -->
+        <div id="blogBody"></div>
+    </main>
+
+    <!-- Private: places + posts are encrypted (travel-data.enc.js). private.js unlocks them, then runs blog.js -->
+    <script src="private.js" data-next="blog.js"></script>
+</body>
+</html>

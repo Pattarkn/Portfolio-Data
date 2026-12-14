@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | ติดต่อ</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="page-contact">
+    <!-- Top menu: built by nav.js (edit the menu there) -->
+    <nav class="top-nav" id="topNav"></nav>
+    <script src="nav.js"></script>
+
+    <main class="contact-wrap">
+
+        <!-- About me (edit the text to suit you) -->
+        <section class="contact-card about">
+            <h1>Let's work together</h1>
+            <p class="th-sub">ติดต่อเพื่อร่วมงาน</p>
+
+            <div class="me">
+                <div class="avatar">P</div>
+                <div>
+                    <div class="me-name">Pattarakan Prapan</div>
+                    <div class="me-role">Data processor · Chiang Mai, Thailand</div>
+                </div>
+            </div>
+
+            <p>Open to:</p>
+            <ul class="offer-list">
+                <li><span>💼</span> Job opportunities in data science, geospatial or data analyst roles</li>
+                <!-- <li><span>🗺️</span> Building web maps and websites for your project or organisation</li> -->
+                <li><span>🤝</span> Collaboration on GIS, environmental or ocean data</li>
+            </ul>
+            <p class="small">Send a message with the form and I'll reply by email.</p>
+            <!-- Your email shown on the page: change BOTH places below to your real address -->
+            <p class="small">Or email me directly:
+                <a href="mailto:pattarakan.prapan@gmail.com">pattarakan.prapan@gmail.com</a>
+            </p>
+        </section>
+
+        <!-- Contact form -->
+        <section class="contact-card">
+            <h2>Send a message <span class="th-sub-inline">ส่งข้อความ</span></h2>
+
+            <form id="contactForm" novalidate>
+                <label for="cName">Name <span class="th">ชื่อ</span> *</label>
+                <input id="cName" name="name" type="text" required placeholder="Your name">
+
+                <label for="cEmail">Email <span class="th">อีเมล</span> *</label>
+                <input id="cEmail" name="email" type="email" required placeholder="you@example.com">
+
+                <label for="cOrg">Company / organisation <span class="th">บริษัท / หน่วยงาน</span></label>
+                <input id="cOrg" name="organisation" type="text" placeholder="Optional">
+
+                <label for="cTopic">Topic <span class="th">เรื่องที่ต้องการติดต่อ</span> *</label>
+                <select id="cTopic" name="topic" required>
+                    <option value="">— Choose a topic —</option>
+                    <option value="Hiring / job opportunity">Hiring / job opportunity · จ้างงาน / ตำแหน่งงาน</option>
+                    <!-- <option value="Website or web map project">Make a website or web map · จ้างทำเว็บไซต์ / แผนที่</option> -->
+                    <option value="Collaboration">Collaboration · ร่วมงาน / โปรเจกต์</option>
+                    <option value="Other">Other · อื่น ๆ</option>
+                </select>
+
+                <!-- Shown only for website projects -->
+                <div id="projectExtra" class="extra" hidden>
+                    <label for="cBudget">Budget range <span class="th">งบประมาณ</span></label>
+                    <select id="cBudget" name="budget">
+                        <option value="">Not sure yet · ยังไม่แน่ใจ</option>
+                        <option>Under 10,000 THB</option>
+                        <option>10,000 – 30,000 THB</option>
+                        <option>30,000 – 60,000 THB</option>
+                        <option>Over 60,000 THB</option>
+                    </select>
+
+                    <label for="cDeadline">When do you need it? <span class="th">ต้องการเมื่อไหร่</span></label>
+                    <input id="cDeadline" name="deadline" type="text" placeholder="e.g. by March 2027">
+                </div>
+
+                <label for="cMsg">Message <span class="th">รายละเอียด</span> *</label>
+                <textarea id="cMsg" name="message" rows="6" required
+                          placeholder="Tell me about the role or project…"></textarea>
+
+                <!-- Spam trap: real people never fill this -->
+                <input type="text" id="cHp" name="_gotcha" class="hp" tabindex="-1" autocomplete="off">
+
+                <button type="submit" id="cSend">Send message · ส่งข้อความ</button>
+                <p id="cStatus" class="status" role="status"></p>
+            </form>
+        </section>
+    </main>
+
+    <script src="contact.js"></script>
+</body>
+</html>
